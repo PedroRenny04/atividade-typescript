@@ -1,0 +1,13 @@
+# Dependências
+node_modules/
+
+# Arquivos do Expo
+.expo/
+dist/
+web-build/
+
+# Variáveis de ambiente
+.env
+
+# Arquivos do sistema operacional
+.DS_Store
